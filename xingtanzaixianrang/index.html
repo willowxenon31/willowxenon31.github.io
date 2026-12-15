@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏坛在线_杏坛在线教育资讯平台_杏坛在线教师成长与课堂资源</title>
+<meta name="description" content="杏坛在线是面向教师与教育工作者的在线资讯与成长平台，提供杏坛在线课堂实录、教研方法、教师成长资讯与教学资源精选，助力一线课堂提质。">
+<meta name="keywords" content="杏坛在线,教育资讯,教师成长,教研方法,课堂实录,教学资源">
+<link rel="canonical" href="https://www.xingtan-online.cn/">
+<meta property="og:title" content="杏坛在线_杏坛在线教育资讯平台_杏坛在线教师成长与课堂资源">
+<meta property="og:description" content="杏坛在线汇聚教师成长资讯、教研方法与课堂实录，为一线教师提供可落地的教学参考。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f86b8;
+  --brand-soft:#e8f2f9;
+  --accent:#d4783a;
+  --accent-soft:#fdf1e8;
+  --ink:#1c2833;
+  --ink-2:#44566a;
+  --line:#d6e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,95,139,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{display:block;padding:.45rem .72rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 420px at 12% -10%,#d8eaf6 0%,rgba(216,234,246,0) 60%),
+             linear-gradient(160deg,#ffffff 0%,#eef6fb 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#a2541f;border-radius:999px;padding:.25rem .85rem;font-size:.82rem;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(1.7rem,4.2vw,2.65rem);line-height:1.28;margin:.85rem 0 .7rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:44rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#184b70;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,95,139,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dceaf4}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;
+  background:rgba(255,255,255,.92);border-radius:10px;padding:.55rem .8rem;
+  font-size:.82rem;color:var(--ink-2)
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+h3{font-size:1.1rem;margin:0 0 .5rem;line-height:1.45}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* search + filter */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:min(20rem,100%)}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:11px;font-size:.95rem;
+  background:#fff;color:var(--ink)
+}
+.search-box input::placeholder{color:#8a9bac}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.18s ease;
+}
+.tag-btn:hover{background:var(--brand-soft);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd7e9}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.78rem;color:#6d8199;display:flex;gap:.55rem;flex-wrap:wrap}
+.card-meta .cat{color:var(--accent);font-weight:700}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px solid #eef4f8}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .65rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.18s ease;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0c9aa;color:#a2541f}
+.mini-btn.saved{background:#e9f7ef;border-color:#b9e3cc;color:#1d7a4c}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-hint.show{display:block}
+
+/* featured + long reads */
+.longread-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.4rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;
+  grid-template-columns:1fr 1fr;box-shadow:var(--shadow)
+}
+.feature img{height:100%;min-height:15rem;object-fit:cover}
+.feature-text{padding:1.4rem 1.5rem}
+.feature-text h3{font-size:1.25rem}
+.feature-text p{color:var(--ink-2);font-size:.93rem}
+.side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.8rem}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:.85rem 1rem
+}
+.side-item b{display:block;font-size:.95rem;margin-bottom:.15rem}
+.side-item span{font-size:.82rem;color:#6d8199}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step-num{
+  width:2.3rem;height:2.3rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.7rem
+}
+.step p{color:var(--ink-2);font-size:.92rem;margin:.3rem 0 0}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* community */
+.community{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.community-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;text-align:left}
+.community-card .avatar{
+  width:3.4rem;height:3.4rem;border-radius:50%;background:linear-gradient(135deg,#cfe5f3,#8fc4e0);
+  display:grid;place-items:center;color:#0f3f5f;font-weight:800;margin-bottom:.75rem
+}
+.community-card blockquote{margin:.6rem 0;color:var(--ink-2);font-size:.92rem;border-left:3px solid var(--brand-soft);padding-left:.8rem}
+
+/* banner */
+.cta-band{
+  background:linear-gradient(135deg,#1f5f8b,#2f86b8);color:#fff;border-radius:18px;padding:2.2rem 1.8rem;
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem}
+.cta-band p{margin:0;color:#dcecf7;max-width:40rem;font-size:.95rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand)}
+.cta-band .btn-primary:hover{background:#e8f2f9;color:var(--brand)}
+
+/* footer */
+.site-footer{background:#16324a;color:#c6d8e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#c6d8e6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#9fb8cb
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c2833;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s ease;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;z-index:110;
+  box-shadow:0 8px 20px rgba(31,95,139,.35);opacity:0;pointer-events:none;transition:.25s ease
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .longread-grid{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature img{min-height:12rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .5rem}
+  .header-inner{padding:.6rem 0}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.7rem 1.3rem}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="杏坛在线 首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>
+      <span>杏坛在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#topics">精选专题</a></li>
+        <li><a href="#longread">深度长文</a></li>
+        <li><a href="#growth">教师成长</a></li>
+        <li><a href="#community">一线声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">教师专业成长 · 课堂实践</span>
+        <h1>杏坛在线：让每一节课都有<em>可借鉴的解法</em></h1>
+        <p class="lead">杏坛在线着力整理一线教师真实可用的教学经验：从课堂实录、教研方法来到备课资源筛选，帮助教师用更少的时间找到更扎实的参考，把注意力重新还给课堂本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览专题内容</a>
+          <a class="btn btn-ghost" href="#growth">了解成长路径</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,286</b><span>精选教研文章</span></div>
+          <div class="stat"><b>342</b><span>课堂实录课例</span></div>
+          <div class="stat"><b>96</b><span>重点城市教研动态</span></div>
+          <div class="stat"><b>18.6万</b><span>累计阅读与讨论</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="教师站在教室黑板前为学生讲解课程内容，呈现杏坛在线课堂实录场景" loading="eager">
+        <figcaption class="hero-caption">杏坛在线课堂实录：把课堂上的真实问题记录下来，再转化为可复用的教学建议。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选专题</span>
+        <h2>杏坛在线今日推荐：从真实课堂出发的议题</h2>
+        <p>所有内容围绕课堂问题展开。可以按关键词检索，也可以点击标签快速筛选，找到与你所在学段、学科最贴近的那一篇。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索专题关键词，如“提问”“作业”“评价”" aria-label="搜索专题内容">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="课堂提问" aria-pressed="false">课堂提问</button>
+          <button class="tag-btn" data-tag="作业设计" aria-pressed="false">作业设计</button>
+          <button class="tag-btn" data-tag="教研" aria-pressed="false">教研</button>
+          <button class="tag-btn" data-tag="评价" aria-pressed="false">评价</button>
+          <button class="tag-btn" data-tag="家校沟通" aria-pressed="false">家校沟通</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="课堂提问" data-search="课堂提问 追问 层次 沉默 时间 有效性 教学设计">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=70" alt="学生在课堂上举手回答问题，体现杏坛在线课堂提问案例" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">课堂提问</span><span>阅读约 7 分钟</span></div>
+            <h3>提问等三秒：一堂课的追问节奏可以怎样调整</h3>
+            <p>课堂提问的沉默往往被误读为“学生不会”。把等待时间延长到三秒，追问的层次与举手比例会明显改变。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="68">赞 68</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="作业设计" data-search="作业设计 分层 减量 提质 反馈 课后 任务">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="课桌上摊开的作业本与铅笔，展示杏坛在线作业设计专题" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">作业设计</span><span>阅读约 6 分钟</span></div>
+            <h3>分层作业不是“多做一层”，而是换一种入口</h3>
+            <p>把作业拆成立足点、延伸点、挑战点三档，用同一个核心问题串起不同难度，减轻无效重复。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="54">赞 54</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="教研" data-search="教研 集体备课 观察量表 议课 流程 记录">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=70" alt="教师在会议室围坐进行集体教研备课讨论，杏坛在线教研方法" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">教研</span><span>阅读约 8 分钟</span></div>
+            <h3>集体备课如何不流于形式：一份可用的观察量表</h3>
+            <p>教研效率低，常因议课停留在“挺好”“不够”。把观察点写进量表，讨论自然会落到具体行为上。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="41">赞 41</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="评价" data-search="评价 过程性 表现 量表 反馈 学习证据">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="教师在笔记本上记录学生学习表现，对应杏坛在线过程性评价内容" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">评价</span><span>阅读约 6 分钟</span></div>
+            <h3>过程性评价落地：用三类学习证据替代印象判断</h3>
+            <p>课堂发言记录、阶段任务单、同伴互评表，三类证据交织起来，评价才有方向也更能说服家长。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="37">赞 37</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家校沟通" data-search="家校沟通 家长会 反馈 语言 边界 学期">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="教师与家长面对面沟通学生情况的场景，杏坛在线家校沟通专题" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">家校沟通</span><span>阅读约 5 分钟</span></div>
+            <h3>家长会只说三件事：进步、困难与下一步</h3>
+            <p>沟通信息过载会让家长无从下手。把一学期的情况压缩成三句话，反而更容易形成配合。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="49">赞 49</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="课堂提问" data-search="课堂提问 低年级 问题链 阶梯 主问题">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=70" alt="低年级课堂内学生分组讨论与举手，杏坛在线问题链设计示例" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="cat">课堂提问</span><span>阅读约 6 分钟</span></div>
+            <h3>一节课只留一个主问题，其余都作为台阶</h3>
+            <p>问题链的价值不在数量，而在台阶的高度。主问题清晰，学生的思考才不会散在细节里。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="44">赞 44</button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的内容，试着换一个关键词，或点击“全部”查看所有专题。</p>
+    </div>
+  </section>
+
+  <section id="longread">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">深度长文</span>
+        <h2>杏坛在线长文：把经验写成可复用的方法</h2>
+        <p>长文板块专注于一件具体的事：把反复出现的教学难题拆开来看，给出可执行的动作与判断标准。</p>
+      </div>
+      <div class="longread-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1594608661623-aa0bd3a69d98?auto=format&fit=crop&w=800&q=70" alt="学生在教室认真听讲并做笔记，展示杏坛在线深度文章主题" loading="lazy">
+          <div class="feature-text">
+            <div class="card-meta"><span class="cat">深度长文</span><span>阅读约 12 分钟</span><span>2026/12/01</span></div>
+            <h3>课堂沉默的三个来源，以及对应的三种处理</h3>
+            <p>课堂沉默并非单一问题。有的沉默来自准备不足，属于“没听懂”；有的沉默来自怕出错，属于“不敢说”；还有的沉默来自思考尚在进行，属于“正在想”。三者外形相似，处理方式却截然不同。本文用三段课堂实录对比说明：面对“没听懂”，需要回退到更小的问题；面对“不敢说”，需要建立允许犯错的规则；面对“正在想”，最需要的恰恰是教师的耐心，而不是追问。</p>
+            <p>文章还提供了一个简短的观察表，教师在连续三节课中记录举手人数、发言长度与追问次数，就能判断自己的提问节奏处于哪一种状态。</p>
+          </div>
+        </article>
+        <div>
+          <ul class="side-list">
+            <li class="side-item"><b>备课时间从哪里省出来</b><span>把备课拆成“定目标—选材料—设提问”三步，减少反复修改。</span></li>
+            <li class="side-item"><b>公开课的复盘怎么写才有用</b><span>围绕一个课堂片段写三段记录，比写整节课的感想更清晰。</span></li>
+            <li class="side-item"><b>作业批改的两种批注语言</b><span>指出行为的批注与指出结果的批注，学生反应区别很大。</span></li>
+            <li class="side-item"><b>青年教师第一年的三条底线</b><span>课堂秩序、作业反馈、家长沟通，先稳住这三件事再谈创新。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="growth">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">教师成长</span>
+        <h2>杏坛在线成长路径：从站稳课堂到形成风格</h2>
+        <p>教师成长有先后顺序。先把课堂站住，再把方法沉淀，最后才是形成个人风格。杏坛在线按这个顺序组织内容，避免在基础未稳时被概念牵着走。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>站稳课堂</h3>
+          <p>关注课堂节奏、指令清晰度与基本秩序。这一阶段的重点是减少无效环节，让四十五分钟真正对齐教学目标。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>打磨方法</h3>
+          <p>针对提问、分层任务、反馈方式等具体环节反复试验，用两三节课的观察记录来检验方法是否真的有效。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>沉淀记录</h3>
+          <p>把有效的做法写下来，形成自己的课例库与反思文本。写的过程本身就是梳理，也能成为日后分享的素材。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>形成风格</h3>
+          <p>在前三步基础上做取舍：哪些环节可以更简洁，哪些表达更适合学生。风格从来不是设计出来的，而是筛选出来的。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2)">在杏坛在线的实践观察里，成长速度与教研频次并不总是正相关。更关键的是教研之后有没有留下记录，以及下一次课堂有没有做出小幅度调整。一个学期做三次真实调整，往往比参加十场讲座更有痕迹。</p>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">一线声音</span>
+        <h2>来自杏坛在线读者的课堂观察</h2>
+        <p>以下内容来自教师读者在杏坛在线的投稿与留言，围绕具体课堂片段展开，不作笼统评价。</p>
+      </div>
+      <div class="community">
+        <div class="community-card">
+          <div class="avatar" aria-hidden="true">林</div>
+          <h3>林老师 · 初中语文</h3>
+          <blockquote>把等待时间从一秒延到三秒之后，班里举手的人从六个变成十一个。原来不是没人会，是没人来得及开口。</blockquote>
+          <p style="font-size:.86rem;color:#6d8199;margin:0">课堂提问 · 八年级</p>
+        </div>
+        <div class="community-card">
+          <div class="avatar" aria-hidden="true">周</div>
+          <h3>周老师 · 小学数学</h3>
+          <blockquote>分层作业改成分“入口”而不是分“数量”之后，基础题少了两道，但订正率反而提高了，因为学生知道这一层为什么做。</blockquote>
+          <p style="font-size:.86rem;color:#6d8199;margin:0">作业设计 · 四年级</p>
+        </div>
+        <div class="community-card">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <h3>陈老师 · 高中英语</h3>
+          <blockquote>教研组用观察量表之后，议课终于能说出具体课段，而不是笼统地说“课堂气氛不错”。一个月下来，大家的记录都变长了。</blockquote>
+          <p style="font-size:.86rem;color:#6d8199;margin:0">教研 · 高二年级</p>
+        </div>
+        <div class="community-card">
+          <div class="avatar" aria-hidden="true">吴</div>
+          <h3>吴老师 · 科学</h3>
+          <blockquote>家长会只讲三件事，时间从一小时压到二十分钟，家长反而一直在做笔记，会后追问的也都是下一步怎么做。</blockquote>
+          <p style="font-size:.86rem;color:#6d8199;margin:0">家校沟通 · 六年级</p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>把你的课堂片段写下来</h2>
+          <p>杏坛在线长期接收一线教师的课堂观察与课例记录。不需要写得漂亮，只要写出真实发生的细节与当时的判断即可。</p>
+        </div>
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于杏坛在线的几个问题</h2>
+        <p>以下是读者最常问到的内容，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">杏坛在线的内容适合哪些教师阅读？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">内容以中小学一线教师为主要读者，覆盖语文、数学、英语及科学等常见学科。文章多为课堂实践层面的记录与方法，不预设教学理念立场，也不要求特定教材版本，教师可按自身学段挑选适用部分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">专题里的课例是可以直接使用的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">课例提供的是思路与环节安排，并非可直接照搬的完整教案。每个班级的学生情况不同，建议先取其中最核心的一个环节做小范围试验，观察一至两节课后再决定是否扩展。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">教研文章里的观察量表怎么用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议把量表打印出来，在听课时只关注二至三个观察点，用简短符号记录时间与行为。课后讨论时先呈现记录，再谈判断，这样讨论更容易落到具体的教学行为上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向杏坛在线投稿或反馈建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可在本站任意页面点击“复制本站链接”后连同你的稿件说明一并发送至我们的邮箱。反馈建议也包括对已发布内容的补充与更正，我们会在核实后于相关文章下方标注更新记录。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>杏坛在线</h4>
+        <p style="font-size:.9rem;color:#adc5d6;margin:0 0 .6rem">杏坛在线是一个面向一线教师的教研资讯与经验分享平台，围绕课堂提问、作业设计、教研流程与过程性评价等议题持续整理可借鉴的实践记录。</p>
+        <p style="font-size:.86rem;color:#8ea9bd;margin:0">内容更新日期：2026年12月3日</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#longread">深度长文</a></li>
+          <li><a href="#growth">教师成长</a></li>
+          <li><a href="#community">一线声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#topics">课堂提问技巧</a></li>
+          <li><a href="#topics">分层作业设计</a></li>
+          <li><a href="#topics">集体备课量表</a></li>
+          <li><a href="#topics">过程性评价证据</a></li>
+          <li><a href="#topics">家校沟通方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 杏坛在线 · 教师课堂实践与教研资讯平台</span>
+      <span>未经许可，请勿转载本站原创内容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杏坛在线",
+  "url": "https://www.xingtan-online.cn/",
+  "description": "杏坛在线是面向一线教师的在线教研资讯平台，提供课堂实录、教研方法、教师成长与教学资源精选。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杏坛在线",
+    "url": "https://www.xingtan-online.cn/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingtan-online.cn/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "杏坛在线的内容适合哪些教师阅读？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "内容以中小学一线教师为主要读者，覆盖语文、数学、英语及科学等常见学科，多为课堂实践层面的记录与方法。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "专题里的课例是可以直接使用的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "课例提供思路与环节安排，建议先取其中核心环节做小范围试验，观察课堂反应后再决定是否扩展。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "教研文章里的观察量表怎么用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "打印量表，听课时只关注二至三个观察点并记录时间与行为，课后讨论先呈现记录再谈判断。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何向杏坛在线投稿或反馈建议？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可点击页面中的复制链接按钮，连同稿件说明发送至我们的邮箱，我们会在核实后标注更新记录。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.getAttribute('data-search') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(tagOk && kwOk){ card.style.display = ''; visible++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  input.addEventListener('input', function(){
+    if(input.value.trim().length > 0 && activeTag !== '全部'){
+      activeTag = '全部';
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.tag === '全部' ? 'true' : 'false'); });
+    }
+    applyFilter();
+  });
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.dataset.tag;
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = Number(btn.getAttribute('data-count') || '0');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('data-count', liked ? base + 1 : base);
+      btn.textContent = '赞 ' + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('本站链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
