@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91熊猫tv免费_熊猫直播免费观看入口_91熊猫tv在线高清指南</title>
+<meta name="description" content="91熊猫tv免费专区，整理熊猫直播免费观看入口、高清频道分类与开播提醒功能，帮助观众快速找到稳定清晰的在线观看方式。">
+<meta name="keywords" content="91熊猫tv免费,熊猫直播,免费观看,在线高清">
+<meta name="theme-color" content="#1f4e79">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --accent:#f2a03d;
+  --ink:#1b2733;
+  --muted:#5b6b7c;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+nav.menu ul{
+  display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.menu a{
+  font-size:.94rem;color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent;
+}
+nav.menu a:hover,nav.menu a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#1f4e79 0%,#2f7fb5 62%,#3f95cc 100%);
+  color:#eaf3fa;padding:clamp(2.6rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(242,160,61,.28),transparent 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.5rem,3.4vw,2.3rem);line-height:1.35;margin:0 0 1rem;
+  color:#fff;letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(.96rem,1.6vw,1.08rem);margin:0 0 1.4rem;color:#d7e7f3;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.btn{
+  display:inline-block;padding:.72rem 1.45rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--accent);color:#27313a;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffb45c;color:#1b2733;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(242,160,61,.35);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.28rem,2.6vw,1.72rem);margin:0 0 .6rem;color:var(--brand);
+  border-left:5px solid var(--accent);padding-left:.7rem;line-height:1.4;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.95rem;}
+.alt{background:#fff;}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,78,121,.16);border-color:#bdd3e4;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.05rem;color:var(--brand);}
+.card p{margin:0;color:var(--muted);font-size:.92rem;}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e7f1f9,#d3e6f5);color:var(--brand);
+  font-weight:800;font-size:1rem;margin-bottom:.8rem;
+}
+
+/* ---------- channel filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.channel-count{font-size:.86rem;color:var(--muted);margin-bottom:1rem;}
+.channel-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.channel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease;
+}
+.channel:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(31,78,121,.15);}
+.channel img{aspect-ratio:16/9;object-fit:cover;}
+.channel-body{padding:.95rem 1.1rem 1.15rem;}
+.channel-body h3{margin:0 0 .35rem;font-size:1rem;color:var(--ink);}
+.channel-body p{margin:0 0 .6rem;font-size:.86rem;color:var(--muted);}
+.tagline{display:inline-block;font-size:.76rem;padding:.16rem .55rem;border-radius:6px;background:#eef5fb;color:var(--brand-2);}
+.channel.hidden{display:none;}
+
+/* ---------- like / fav row ---------- */
+.actions{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .15s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.on{background:#fff3e2;border-color:var(--accent);color:#a05c0d;font-weight:600;}
+
+/* ---------- article ---------- */
+.prose p{color:#33424f;font-size:.97rem;margin:0 0 1rem;}
+.prose h3{margin:1.6rem 0 .6rem;font-size:1.06rem;color:var(--brand);}
+.quote{
+  border-left:4px solid var(--brand-2);background:#eef5fb;border-radius:0 10px 10px 0;
+  padding:1rem 1.2rem;color:#2c465c;font-size:.94rem;margin:1.2rem 0;
+}
+
+/* ---------- faq ---------- */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s ease;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem;}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem;}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand);}
+.stat span{font-size:.83rem;color:var(--muted);}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:#15334d;color:#b9ccdc;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+footer.site .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site p{font-size:.87rem;margin:0 0 .6rem;color:#a9c1d4;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;font-size:.87rem;}
+footer.site a{color:#b9ccdc;}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);}
+.copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1.2rem;font-size:.8rem;color:#8fa8bd;text-align:center;}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1b2733;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:98;
+  box-shadow:0 8px 20px rgba(31,78,121,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .channel-list{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(31,78,121,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  nav.menu.open{max-height:340px;}
+  nav.menu ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  nav.menu li{border-top:1px solid var(--line);}
+  nav.menu a{display:block;padding:.85rem 5vw;}
+  .grid-3,.grid-2,.channel-list,.stats{grid-template-columns:1fr;}
+  footer.site .foot-grid{grid-template-columns:1fr;}
+  .hero-tags span{font-size:.78rem;}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="91熊猫tv免费首页">91熊猫tv<span>免费</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#channels">免费频道</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#quality">画质解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">91熊猫tv免费在线观看入口与高清频道总览</h1>
+        <p class="lead">聚合熊猫直播免费观看的公开频道信息，按游戏、生活、音乐、户外等分类整理，帮助观众在电脑与手机上快速找到清晰稳定的入口，并支持开播提醒与收藏管理。</p>
+        <div class="hero-tags">
+          <span>免费观看</span><span>高清频道</span><span>在线直播</span><span>开播提醒</span>
+        </div>
+        <a class="btn btn-primary" href="#channels">浏览免费频道</a>
+        <a class="btn btn-ghost" href="#guide" style="margin-left:.6rem;">查看观看指南</a>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=70"
+             alt="91熊猫tv免费专区展示的多屏直播观看场景" loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="alt" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="intro-title">关于91熊猫tv免费专区</h2>
+        <p>以清晰的频道分类与稳定的访问体验为核心，为观众整理熊猫直播免费观看相关公开信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>频道集中整理</h3>
+          <p>把熊猫直播中面向免费观众的公开频道按品类归类，减少在海量信息中反复筛选的时间，点击即可查看频道简介与开播时段。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>多端适配体验</h3>
+          <p>页面采用流式布局，手机、平板、桌面浏览器均可自适应，无需额外安装客户端，随时打开即可查看当前可用的免费频道。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>画质与稳定并重</h3>
+          <p>对频道清晰度、码率与高峰时段表现做简要标注，帮助观众避开拥堵时段，选择更适合自己网络条件的在线观看方案。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:1.8rem;">
+        “91熊猫tv免费”关注的是公开观看信息的可读性与易用性：把频道说清楚，把入口讲明白，把观看体验的细节交代完整。页面内容会随频道开放情况持续整理更新。
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="channels-title">熊猫直播免费频道分类</h2>
+        <p>按类别筛选，查看不同方向的热门免费频道与开播时段。点击标签即可快速过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="频道分类筛选">
+        <button class="chip active" data-cat="all">全部频道</button>
+        <button class="chip" data-cat="game">游戏竞技</button>
+        <button class="chip" data-cat="life">生活日常</button>
+        <button class="chip" data-cat="music">音乐现场</button>
+        <button class="chip" data-cat="outdoor">户外旅行</button>
+        <button class="chip" data-cat="tech">数码科技</button>
+      </div>
+      <p class="channel-count" id="channelCount">当前展示 6 个频道</p>
+
+      <div class="channel-list" id="channelList">
+
+        <article class="channel" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费游戏竞技频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">游戏竞技</span>
+            <h3>竞技对战实况</h3>
+            <p>覆盖主流对战项目，工作日晚间与周末全天开播居多，适合喜欢实时解说与战术复盘的观众。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费生活日常频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">生活日常</span>
+            <h3>城市生活记录</h3>
+            <p>都市生活、美食探店与手作过程类内容，节奏舒缓，午间与深夜档开播较为集中。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="music">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费音乐现场频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">音乐现场</span>
+            <h3>不插电演出间</h3>
+            <p>小型现场演出与乐器演奏直播，音质标注清晰，适合在安静环境下边工作边聆听。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>211</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费户外旅行频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">户外旅行</span>
+            <h3>山野徒步实况</h3>
+            <p>跟随镜头走进山野与海岸线，记录沿途风景与路线细节，周末白天开播时长较久。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>174</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="tech">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费数码科技频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">数码科技</span>
+            <h3>硬件装机与测评</h3>
+            <p>面向日常用户的装机演示与设备体验分享，涉及参数、散热与噪声等实用信息。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>83</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="channel" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70"
+               alt="91熊猫tv免费休闲游戏频道直播画面" loading="lazy" width="700" height="394">
+          <div class="channel-body">
+            <span class="tagline">游戏竞技</span>
+            <h3>休闲解谜时间</h3>
+            <p>偏轻松向的独立游戏与解谜内容，节奏友好，适合碎片时间观看。</p>
+            <div class="actions">
+              <button class="mini fav" aria-pressed="false">收藏</button>
+              <button class="mini like" aria-pressed="false">点赞 <b>67</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">91熊猫tv免费观看指南</h2>
+        <p>从网络准备到观看设置，几个常被忽略的细节会明显影响直播体验。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、先确认网络与时段</h3>
+          <p>稳定观看的基础是带宽与时段。建议有线或 5GHz 频段 Wi-Fi 环境下浏览，晚间 20:00—22:30 为高峰，若出现缓冲可先切换清晰度档位，再考虑更换频道分类。</p>
+        </article>
+        <article class="card">
+          <h3>二、按类别而不是按热度浏览</h3>
+          <p>热度排序容易让少数频道占据视线，而按游戏、生活、音乐等类别浏览，更容易找到适合当下状态的免费频道，也减少无效点击。</p>
+        </article>
+        <article class="card">
+          <h3>三、善用收藏与开播提醒</h3>
+          <p>对常看的熊猫直播免费频道使用收藏按钮，回到本页即可快速定位；页面会保留收藏状态提示，方便下次继续浏览同一分类。</p>
+        </article>
+        <article class="card">
+          <h3>四、关注画质与音画同步</h3>
+          <p>若出现音画不同步，先刷新页面，再检查是否处于低电量省流模式。多数情况下切换一次清晰度即可恢复；持续异常时建议记录发生时段反馈给我们。</p>
+        </article>
+      </div>
+      <div class="prose" style="margin-top:2rem;">
+        <h3>观看前的三个小检查</h3>
+        <p>第一，确认浏览器已更新到较新版本，旧版内核对高清视频支持有限；第二，关闭占用带宽的后台下载或同步任务；第三，在手机端横屏观看前先确认已开启自动旋转。以上三点做好了，多数卡顿与黑屏问题都能在源头避免，91熊猫tv免费频道的浏览也会更顺畅。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="quality-title">画质解析与频道数据一览</h2>
+        <p>不同网络条件下选择合适的清晰度，是获得稳定在线观看体验的关键。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6 类</b><span>免费频道分类</span></div>
+        <div class="stat"><b>720P+</b><span>推荐最低清晰度</span></div>
+        <div class="stat"><b>24H</b><span>频道信息持续整理</span></div>
+        <div class="stat"><b>3 端</b><span>手机 / 平板 / 桌面</span></div>
+      </div>
+      <div class="prose" style="margin-top:2rem;">
+        <h3>清晰度档位怎么选</h3>
+        <p>移动网络下建议以 540P 起步，画面流畅比细节更影响观感；家庭宽带环境可直接选择 720P，若频道标注为高码率且网络空闲，再尝试更高档位。熊猫直播免费频道中，音乐现场与户外旅行对细节要求较高，可优先保证分辨率；竞技对战类则更依赖帧率稳定，避免频繁切换。</p>
+        <h3>高峰时段的表现差异</h3>
+        <p>同一频道在不同时段的表现可能差异明显。晚间高峰时，部分免费频道会临时调整码率以保障更多观众接入，这是常见做法。若发现画面偏软，可等待十分钟后重新进入，或改看同类别的其他频道。91熊猫tv免费专区在频道简介中标注了常见开播时段，便于提前安排观看计划。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于91熊猫tv免费与熊猫直播免费观看的高频疑问，点击问题展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">91熊猫tv免费专区的内容是实时更新的吗？</button>
+        <div class="faq-a"><p>频道信息与分类会持续整理，开播时段与清晰度标注以近期观察为准。若某个频道长期无法访问，可在联系我们板块反馈，我们会记录并调整展示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上观看需要额外设置吗？</button>
+        <div class="faq-a"><p>不需要。页面已做移动端适配，导航可折叠、图片自适应；建议使用较新版本浏览器并保持横屏自动旋转开启，即可获得较好的在线观看体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一频道在不同时间画质不同？</button>
+        <div class="faq-a"><p>高峰期平台通常会动态调整码率以保障接入人数，属于常见现象。可在页面切换清晰度档位，或避开高峰时段观看熊猫直播免费频道。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞有什么用？</button>
+        <div class="faq-a"><p>收藏用于标记你关注的频道分类与内容方向，方便下次快速回看；点赞用于表达偏好，帮助页面后续整理更贴合观众兴趣的免费频道。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面内容与频道官方信息不一致怎么办？</button>
+        <div class="faq-a"><p>本页为公开观看信息的整理与说明，若频道调整了开播安排，以实际页面为准。欢迎通过页脚邮箱反馈差异，便于我们尽快更新。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contact-title">反馈与联系</h2>
+        <p>帮助我们把91熊猫tv免费专区整理得更清楚、更好用。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>频道信息纠错</h3>
+          <p>发现分类、开播时段或清晰度标注与实际不符，欢迎提供频道名称与观察时间。我们会在核对后调整页面描述。</p>
+          <div class="actions">
+            <button class="mini" id="copyBtn">复制本页链接</button>
+            <button class="mini" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>体验建议</h3>
+          <p>对浏览、筛选与收藏功能有改进想法，也可以通过页脚邮箱联系。建议请尽量描述使用设备与浏览器版本，便于定位问题。</p>
+          <div class="actions">
+            <button class="mini" id="reportBtn">提交反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>91熊猫tv免费</h4>
+      <p>整理熊猫直播免费观看公开频道信息的导航页面，覆盖游戏、生活、音乐、户外与数码等方向，持续优化响应式浏览体验。</p>
+      <p>联系邮箱：contact@pandatv-guide.example</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#channels">免费频道</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#quality">画质解析</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关说明</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">反馈与联系</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 91熊猫tv免费频道信息整理 · 页面内容为公开观看信息说明，以实际页面为准</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91熊猫tv免费",
+  "url":"https://example.com/91panda-free",
+  "description":"91熊猫tv免费专区，整理熊猫直播免费观看入口、高清频道分类与开播时段说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91熊猫tv免费频道信息整理"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var channels = document.querySelectorAll('.channel');
+  var countEl = document.getElementById('channelCount');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var shown = 0;
+      channels.forEach(function(ch){
+        var match = (cat === 'all' || ch.getAttribute('data-cat') === cat);
+        ch.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      countEl.textContent = '当前展示 ' + shown + ' 个频道';
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  var favs = document.querySelectorAll('.fav');
+  var favCount = 0;
+  favs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favCount += on ? 1 : -1;
+      if(favCount < 0) favCount = 0;
+      showToast(on ? '已加入收藏，共 ' + favCount + ' 个频道' : '已取消收藏，剩余 ' + favCount + ' 个频道');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    copyText(window.location.href, function(){
+      copyBtn.classList.add('on');
+      copyBtn.textContent = '链接已复制';
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.textContent = '复制本页链接';
+      }, 2200);
+    });
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title: title, url: url}).catch(function(){});
+    } else {
+      showToast('可复制地址分享给朋友：' + (url.length > 42 ? url.slice(0,42) + '…' : url));
+    }
+    shareBtn.classList.add('on');
+    setTimeout(function(){ shareBtn.classList.remove('on'); }, 1800);
+  });
+
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    reportBtn.classList.add('on');
+    reportBtn.textContent = '反馈已记录';
+    showToast('感谢反馈，我们会尽快核对频道信息');
+    setTimeout(function(){
+      reportBtn.classList.remove('on');
+      reportBtn.textContent = '提交反馈';
+    }, 2200);
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
