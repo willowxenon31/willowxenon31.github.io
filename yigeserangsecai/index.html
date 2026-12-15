@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个色_品牌配色视觉设计体系_一个色配色美学</title>
+<meta name="description" content="一个色品牌官网，专注单一主色延伸的视觉配色体系与色彩美学实践，提供品牌配色方案、行业色调解析与设计顾问服务。">
+<meta name="keywords" content="一个色,品牌配色,单一主色,色彩体系,视觉设计">
+<meta name="author" content="一个色品牌视觉">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="一个色_品牌配色视觉设计体系_一个色配色美学">
+<meta property="og:description" content="一个色以单一主色构建完整品牌视觉体系，让色彩成为品牌记忆的锚点。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一个色",
+  "alternateName": "一个色品牌视觉",
+  "url": "https://example.com/",
+  "description": "一个色专注单一主色延伸的品牌配色体系与色彩美学实践。",
+  "foundingDate": "2016-05-20",
+  "email": "hello@example.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://example.com/weibo",
+    "https://example.com/wechat"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bd0;
+  --brand-deep:#1d3a8c;
+  --brand-soft:#e8eefc;
+  --brand-tint:#f4f7ff;
+  --accent:#f0642b;
+  --ink:#16203a;
+  --ink-2:#3c4767;
+  --ink-3:#6b7590;
+  --line:#dde3f0;
+  --bg:#fbfcff;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+  --shadow-lg:0 18px 46px rgba(22,32,58,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,252,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:16px;height:16px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;
+  font-size:1rem;color:var(--ink);line-height:1;
+}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{color:var(--brand-deep);background:var(--brand-tint)}
+.header-cta{
+  margin-left:.5rem;background:var(--brand);color:#fff !important;
+  padding:.55rem 1.05rem;border-radius:10px;font-weight:600;
+  transition:.2s;box-shadow:0 6px 16px rgba(47,91,208,.28);
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px);text-decoration:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3ff 0%,#fbfcff 55%,#fff3ec 100%);
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.6rem,5vw,4rem);
+}
+.hero::before{
+  content:"";position:absolute;right:-10%;top:-30%;
+  width:52vw;height:52vw;min-width:320px;min-height:320px;
+  background:radial-gradient(circle at 35% 35%,rgba(47,91,208,.22),transparent 62%);
+  border-radius:50%;
+}
+.hero::after{
+  content:"";position:absolute;left:-12%;bottom:-40%;
+  width:44vw;height:44vw;min-width:280px;min-height:280px;
+  background:radial-gradient(circle at 60% 40%,rgba(240,100,43,.18),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{
+  position:relative;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;letter-spacing:.08em;
+  padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.15rem);
+  letter-spacing:.02em;color:var(--ink);margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,91,208,.3)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-tint);transform:translateY(-2px);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;
+  border-top:1px solid var(--line);padding-top:1.4rem;
+}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand-deep);letter-spacing:.01em}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+
+.hero-card{
+  background:var(--card);border-radius:20px;box-shadow:var(--shadow-lg);
+  padding:1.4rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:13px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card p{
+  font-size:.88rem;color:var(--ink-3);margin:.9rem 0 0;
+}
+.swatches{display:flex;gap:.5rem;margin-top:1rem}
+.swatch{flex:1;aspect-ratio:1/1;border-radius:10px;border:1px solid var(--line)}
+.swatch:nth-child(1){background:#2f5bd0}
+.swatch:nth-child(2){background:#5b7fe0}
+.swatch:nth-child(3){background:#9db4f0}
+.swatch:nth-child(4){background:#e8eefc}
+.swatch:nth-child(5){background:#f0642b}
+
+/* ---------- Section shells ---------- */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .tag{
+  color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.16em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.05rem);color:var(--ink)}
+.sec-head p{color:var(--ink-2)}
+
+.band{background:var(--brand-tint)}
+.band-alt{background:#fff}
+
+/* ---------- Feature grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d4f5}
+.card h3{font-size:1.12rem;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:1.2rem;
+  margin-bottom:.9rem;font-weight:700;
+}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:99px;cursor:pointer;font-size:.9rem;
+  font-family:inherit;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 14px rgba(47,91,208,.24)}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:11px;
+  padding:.3rem .5rem;min-width:min(100%,260px);
+}
+.search-box input{
+  border:0;background:transparent;font-family:inherit;font-size:.92rem;
+  padding:.4rem .3rem;color:var(--ink);width:100%;outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:8px;padding:.35rem .7rem;cursor:pointer;font-family:inherit;font-size:.85rem;font-weight:600;
+}
+.search-box button:hover{background:var(--brand);color:#fff}
+.no-result{display:none;color:var(--ink-3);font-size:.95rem;padding:1rem 0}
+.no-result.show{display:block}
+
+/* ---------- Case cards ---------- */
+.case-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.case-card .thumb{position:relative;overflow:hidden}
+.case-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.case-card:hover .thumb img{transform:scale(1.05)}
+.case-card .thumb .tagline{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.78rem;font-weight:700;padding:.22rem .62rem;border-radius:99px;
+}
+.case-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:1.06rem;margin-bottom:.45rem}
+.case-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.case-meta{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.meta-chip{font-size:.8rem;color:var(--ink-3);background:var(--brand-tint);padding:.16rem .55rem;border-radius:6px}
+.case-actions{display:flex;gap:.5rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:9px;padding:.38rem .72rem;cursor:pointer;font-family:inherit;
+  font-size:.85rem;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-tint)}
+.mini-btn.liked{background:#fff0ea;border-color:var(--accent);color:#c9440f}
+.mini-btn.saved{background:#e9f7ef;border-color:#2f9e63;color:#1f7a49}
+
+/* ---------- Process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- Quote / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.45rem,3vw,2rem)}
+.strip{
+  display:flex;height:14px;border-radius:99px;overflow:hidden;margin:1.2rem 0;
+}
+.strip span{flex:1}
+.strip span:nth-child(1){background:#1d3a8c}
+.strip span:nth-child(2){background:#2f5bd0}
+.strip span:nth-child(3){background:#5b7fe0}
+.strip span:nth-child(4){background:#9db4f0}
+.strip span:nth-child(5){background:#f0642b}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1.05rem 1.2rem;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;
+}
+.faq-q:hover{background:var(--brand-tint)}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* ---------- Comment ---------- */
+.comment-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;margin-top:1.4rem;
+}
+.comment-box h3{font-size:1.05rem}
+.comment-list{list-style:none;padding:0;margin:0}
+.comment-list li{
+  border-top:1px solid var(--line);padding:.9rem 0;font-size:.93rem;color:var(--ink-2);
+}
+.comment-list li strong{color:var(--ink);display:block;font-size:.9rem;margin-bottom:.15rem}
+.comment-toggle{margin-top:.6rem}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(47,91,208,.36);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:var(--ink);color:#c3cbe0;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;
+  margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c3cbe0}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem}
+.footer-brand p{font-size:.9rem;color:#9aa5c0;max-width:24em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8b95b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem .9rem 1rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem}
+  .header-cta{margin-left:0;text-align:center;margin-top:.4rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>一个色</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">理念</a>
+      <a href="#system">色彩体系</a>
+      <a href="#cases">配色案例</a>
+      <a href="#process">服务流程</a>
+      <a href="#news">色彩观察</a>
+      <a href="#faq">常见问题</a>
+      <a class="header-cta" href="#contact">预约色彩顾问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">单一主色 · 品牌视觉体系</span>
+      <h1 id="hero-title">一个色，让<em>色彩记忆</em>成为品牌的锚点</h1>
+      <p class="hero-lead">一个色主张用一支主色贯穿品牌的全部触点：从标志、包装、门店到数字界面，让受众在三秒内认出你。我们以色彩美学为方法，帮助品牌削减视觉噪音，把注意力还给真正重要的信息。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#cases">查看配色案例</a>
+        <a class="btn btn-ghost" href="#system">了解色彩体系</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>品牌主色提案</span></div>
+        <div><strong>9 年</strong><span>色彩美学实践</span></div>
+        <div><strong>96%</strong><span>客户复购与转介</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=900&q=70" alt="一个色品牌视觉工作室中的单色海报墙与蓝色色卡陈列" loading="eager">
+      <div class="swatches" aria-hidden="true">
+        <span class="swatch"></span><span class="swatch"></span><span class="swatch"></span>
+        <span class="swatch"></span><span class="swatch"></span>
+      </div>
+      <p>从一个色到一套体系：主色、明度阶、辅助中性色与点缀色，构成可执行的品牌色彩规则。</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Brand Idea</span>
+      <h2 id="about-title">为什么只用一个色，反而更有力量</h2>
+      <p>色彩越多，记忆越薄。一个色相信，品牌辨识度不来自颜色的数量，而来自主色在时间与场景中的坚持。我们把这种坚持变成一套可复制、可管理的色彩语言。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">◐</div>
+        <h3>记忆效率更高</h3>
+        <p>大脑对高频出现的单一色彩形成条件反射。一个色用稳定的主色反复出现，让品牌在信息洪流中被快速识别，降低消费者的认知成本。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">◍</div>
+        <h3>视觉噪音更低</h3>
+        <p>减少颜色竞争之后，版式、留白与文字得以被看见。一个色强调克制的明度阶设计，让信息层级清晰，也让品牌看起来更专业、更自信。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">◎</div>
+        <h3>执行成本更可控</h3>
+        <p>单一主色体系可显著降低印刷、物料与运营的统一难度。一个色会给出可落地的主色数值、印刷替代参考与多场景使用比例，减少跨部门沟通损耗。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="system" class="band-alt" aria-labelledby="system-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Color System</span>
+      <h2 id="system-title">一个色的三层色彩结构</h2>
+      <p>一套可落地的单一主色体系，通常由主色锚点、明度阶与中性支撑三层构成。以下是我们为一个色客户建立色彩资产时的通用框架。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">01</div>
+        <h3>主色锚点</h3>
+        <p>从行业属性、品牌性格与使用场景出发，锁定唯一的主色。它承担识别与强调的双重职责，在界面中通常不超过整体面积的 20%，却决定了全部的性格。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">02</div>
+        <h3>明度阶</h3>
+        <p>由主色延伸出 5 至 7 级明度阶，用于区分背景、容器、边框与状态。一个色强调用同一色相的深浅变化建立层级，而不是不断引入新的颜色。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">03</div>
+        <h3>中性支撑</h3>
+        <p>以带一点主色倾向的中性灰作为底色与文字色，让画面整体统一。中性色不抢戏，却决定了页面是否耐看，也是长内容阅读体验的关键。</p>
+      </article>
+    </div>
+    <div style="margin-top:1.6rem" class="split">
+      <div>
+        <h3>可访问性：让一个色被每个人看见</h3>
+        <p>一个色在提案阶段即进行对比度校验。正文与背景的对比度维持在 4.5:1 以上，大字号标题不低于 3:1；主色用于按钮时，同时提供描边与焦点态，确保色觉差异用户依然能顺畅操作。</p>
+        <p>我们不把色彩当作装饰，而把它视为信息结构的一部分。一个色的每一份色彩规范文档，都会附上对比度数值与使用禁区，方便设计与开发同时遵循。</p>
+        <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70" alt="一个色色彩体系中的蓝色主色明度阶梯与色卡比对" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="cases" aria-labelledby="cases-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Cases</span>
+      <h2 id="cases-title">一个色配色案例库</h2>
+      <p>按行业筛选，看看单一主色如何在消费、科技、餐饮与文化领域落地。每个案例都可以点赞与收藏，方便你整理自己的参考清单。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="案例筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="consumer">消费品牌</button>
+      <button class="chip" data-filter="tech">科技产品</button>
+      <button class="chip" data-filter="food">餐饮空间</button>
+      <button class="chip" data-filter="culture">文化机构</button>
+      <div class="search-box">
+        <input type="search" id="caseSearch" placeholder="搜索案例关键词" aria-label="搜索案例关键词">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid-3" id="caseGrid">
+      <article class="case-card" data-cat="consumer" data-key="青柚 个护 蓝绿主色 包装">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="青柚个护品牌采用蓝绿色单一主色的包装陈列" loading="lazy">
+          <span class="tagline">消费品牌</span>
+        </div>
+        <div class="case-body">
+          <h3>青柚个护主色重塑</h3>
+          <p>以蓝绿作为唯一主色，覆盖瓶身、外盒与陈列架。一个色团队将主色拆解为三档明度，用于区分清洁、护理与香氛三条产品线，货架辨识度明显提升。</p>
+          <div class="case-meta"><span class="meta-chip">主色 蓝绿</span><span class="meta-chip">包装系统</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="128">♥ <span>128</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" data-cat="tech" data-key="澜图 数据 科技 蓝 界面 主色">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=70" alt="澜图数据平台采用蓝色单一主色的界面与图表配色" loading="lazy">
+          <span class="tagline">科技产品</span>
+        </div>
+        <div class="case-body">
+          <h3>澜图数据平台界面主色</h3>
+          <p>为数据可视化产品建立以蓝为锚点的界面色彩，图表使用同色系明度变化区分序列，减少多色叠加带来的误读，让使用者更快抓住关键数据。</p>
+          <div class="case-meta"><span class="meta-chip">主色 钴蓝</span><span class="meta-chip">界面规范</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="96">♥ <span>96</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" data-cat="food" data-key="灶间 餐饮 橙红 门头 空间">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=70" alt="灶间餐饮空间以橙红单一主色打造的门头与灯光" loading="lazy">
+          <span class="tagline">餐饮空间</span>
+        </div>
+        <div class="case-body">
+          <h3>灶间小馆橙红主色门头</h3>
+          <p>餐饮品牌需要一个在夜里也能被记住的颜色。一个色以橙红贯穿门头、菜单与餐具，用低饱和墙面中和热烈感，形成热而不燥的空间气质。</p>
+          <div class="case-meta"><span class="meta-chip">主色 橙红</span><span class="meta-chip">空间导视</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="174">♥ <span>174</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" data-cat="culture" data-key="岸上 美术馆 墨绿 展览 视觉">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="岸上美术馆展览以墨绿单一主色的海报与展厅墙面" loading="lazy">
+          <span class="tagline">文化机构</span>
+        </div>
+        <div class="case-body">
+          <h3>岸上美术馆年度主色</h3>
+          <p>为年度展览系列确定墨绿主色，统一海报、导览手册与展厅墙面。一个色用同一色相承担全年十二场展览的连续性，让观众在一年内形成稳定的视觉期待。</p>
+          <div class="case-meta"><span class="meta-chip">主色 墨绿</span><span class="meta-chip">展览视觉</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="88">♥ <span>88</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" data-cat="consumer" data-key="棉间 家居 米灰 主色 织物">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="棉间家居品牌以米灰单一主色呈现的织物与包装" loading="lazy">
+          <span class="tagline">消费品牌</span>
+        </div>
+        <div class="case-body">
+          <h3>棉间家居的米灰主色</h3>
+          <p>家居织物品牌希望传递轻盈的日常感。一个色以米灰为主色，配合不同明度的同色阶展示床品层次，让产品图片在电商环境中保持统一调性。</p>
+          <div class="case-meta"><span class="meta-chip">主色 米灰</span><span class="meta-chip">电商视觉</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="112">♥ <span>112</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case-card" data-cat="tech" data-key="弦外 智能硬件 紫 主色 品牌">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="弦外智能硬件品牌采用紫色单一主色的产品与包装" loading="lazy">
+          <span class="tagline">科技产品</span>
+        </div>
+        <div class="case-body">
+          <h3>弦外智能硬件紫色主色</h3>
+          <p>在同类产品普遍使用蓝与灰的品类中，一个色为客户选择紫色作为唯一主色，配合哑光材质，塑造更亲近的科技表情，并同步更新了应用与说明书配色。</p>
+          <div class="case-meta"><span class="meta-chip">主色 紫</span><span class="meta-chip">硬件配色</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like" data-count="141">♥ <span>141</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的案例，换个关键词试试，或点击“全部”查看完整案例库。</p>
+  </div>
+</section>
+
+<section id="process" class="band" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Process</span>
+      <h2 id="process-title">一个色如何交付一套主色体系</h2>
+      <p>从调研到落地，我们把一个色的工作拆成四个可验收的阶段，每个阶段都有明确的交付物，方便品牌方内部对齐与推进。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>色彩调研</h3>
+        <p>梳理行业色彩习惯、竞品主色分布与目标人群的审美偏好，输出《品类色彩地图》，为选择唯一主色提供可讨论的依据。</p>
+      </article>
+      <article class="step">
+        <h3>主色提案</h3>
+        <p>提出 1 至 2 个主色方向，并附上明度阶、中性色与点缀色建议，同时在真实物料上做小样比对，避免屏幕色差带来的判断偏差。</p>
+      </article>
+      <article class="step">
+        <h3>体系规范</h3>
+        <p>形成《一个色品牌色彩手册》，涵盖主色数值、使用比例、组合禁区、可访问性对比度与多场景示例，可直接交付给设计与开发。</p>
+      </article>
+      <article class="step">
+        <h3>落地陪跑</h3>
+        <p>在包装、门店与数字界面落地期间提供三轮校对，处理印刷专色替代、屏幕渲染差异与跨物料一致性问题，确保一个色真正被用对。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="band-alt" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Observation</span>
+      <h2 id="news-title">色彩观察：一个色在 2026 年的三个趋势</h2>
+      <p>我们在近一年的品牌项目中反复遇到同一种倾向：客户不再追求更多颜色，而是希望把颜色用得更深。以下是我们对一个色趋势的观察。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>趋势一 · 单色的材质表达</h3>
+        <p>同一个主色，在纸张、织物、金属与屏幕上会呈现完全不同的质感。一个色的做法是把材质当作色彩的第二次设计，通过哑光与高光的对比，在不增加颜色的前提下丰富层次。</p>
+      </article>
+      <article class="card">
+        <h3>趋势二 · 主色的动态延展</h3>
+        <p>越来越多的品牌在数字场景中让主色缓慢呼吸——按钮的悬停、加载的渐变、数据变化的过渡。一个色认为动效应当克制，主色的出现频率与节奏比颜色本身更能传递品牌性格。</p>
+      </article>
+      <article class="card">
+        <h3>趋势三 · 可访问性优先</h3>
+        <p>色彩方案的可访问性正在从“加分项”变成“准入项”。一个色在近年的提案中，优先确保正文对比度、焦点态与状态色在色觉差异下依然可辨，再讨论美感上的取舍。</p>
+      </article>
+      <article class="card">
+        <h3>趋势四 · 跨媒介的一致性</h3>
+        <p>线下门店的灯光、包装的印刷与线上界面的屏幕往往各自为政。一个色通过统一的色值管理与实物色卡校正，让同一个主色在不同媒介中保持稳定，减少品牌资产的流失。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2 id="faq-title">一个色常见问题</h2>
+      <p>关于单一主色体系，品牌方最常提出的几个疑问，我们在这里集中回答。点击问题即可展开详细说明。</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">只有一个主色，会不会显得单调？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不会。一个色通过主色的明度阶、材质对比与留白来制造层次。真正的单调来自缺乏层级，而不是颜色数量少。同色相的深浅变化足以构成清晰的界面层级，也更耐看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">主色需要多少面积占比才合适？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常建议主色在整体画面中占 10% 至 20%，中性色占大部分面积。一个色的原则是让主色承担强调与识别，而不是铺满画面，这样品牌色才会在出现时被真正注意到。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">印刷和屏幕的颜色总会不一致，怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>一个色会在色彩手册中同时给出屏幕色值、印刷近似色与实物色卡校对建议，并在打样阶段进行比对。跨媒介一致性需要管理，而不是靠运气。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已有品牌色，还能进入一个色体系吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。多数项目并不推翻原有主色，而是梳理其明度阶与中性色，建立更稳定的使用规则。一个色更关注主色是否被一致地使用，而不是强制更换颜色。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一个色是否适用于小团队和初创品牌？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>尤其适用。资源有限的团队更需要一套简单可执行的色彩规则。单一主色体系所需的决策更少，执行更容易统一，也更容易在早期建立辨识度。</p></div>
+      </div>
+    </div>
+
+    <div class="comment-box">
+      <h3>读者讨论</h3>
+      <p style="font-size:.93rem;color:var(--ink-3)">来自品牌主理人与设计从业者对一个色实践的真实反馈，点击按钮展开全部内容。</p>
+      <ul class="comment-list" id="commentList">
+        <li><strong>林知更 · 品牌主理人</strong>我们按一个色的框架重做了包装，货架上的识别速度确实变快了。</li>
+        <li><strong>周予安 · 视觉设计师</strong>明度阶规范很好用，开发同事终于不用每次问“这个灰用哪个”。</li>
+      </ul>
+      <button class="mini-btn comment-toggle" id="commentToggle" aria-expanded="false">展开更多讨论</button>
+      <button class="mini-btn" id="copyLink" style="margin-left:.4rem">复制本页链接</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band" aria-labelledby="contact-title">
+  <div class="wrap split">
+    <div>
+      <span class="tag" style="color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.16em;display:block;margin-bottom:.5rem">Contact</span>
+      <h2 id="contact-title">预约一次一个色色彩顾问</h2>
+      <p>如果你正在为新品牌寻找主色，或希望梳理已有的色彩资产，欢迎与一个色的顾问团队沟通。我们会在两个工作日内回复，并提供一份初步的品类色彩建议。</p>
+      <p>服务范围包括品牌主色提案、明度阶与中性色系统、包装与门店色彩落地、数字界面色彩规范以及跨媒介一致性校对。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:hello@example.com">发送预约邮件</a>
+        <button class="btn btn-ghost" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=70" alt="一个色顾问团队与品牌方共同比对主色色卡的会议现场" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>一个色</a>
+        <p>一个色是专注单一主色体系的品牌视觉团队，用一支颜色建立品牌记忆，用一套规则保证长期一致。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#system">色彩体系</a></li>
+          <li><a href="#cases">配色案例</a></li>
+          <li><a href="#process">服务流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>色彩主题</h4>
+        <ul>
+          <li><a href="#system">主色与明度阶</a></li>
+          <li><a href="#system">中性色支撑</a></li>
+          <li><a href="#faq">可访问性对比度</a></li>
+          <li><a href="#news">一个色趋势观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系一个色</h4>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>办公地：上海 · 静安</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一个色品牌视觉 · 保留所有权利</span>
+      <span>一个色 · 品牌配色与色彩美学实践</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- Mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---- Case filter ---- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.case-card');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    var kw = keyword.trim().toLowerCase();
+    cards.forEach(function(card){
+      var matchCat = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    keyword = searchInput.value;
+    applyFilter();
+    if(keyword.trim() && noResult.classList.contains('show')){
+      showToast('未找到匹配案例，试试其他关键词');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value;
+    applyFilter();
+  });
+
+  /* ---- Like & Save ---- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    var numEl = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count -= 1;
+        btn.dataset.count = count;
+        numEl.textContent = count;
+      } else {
+        btn.classList.add('liked');
+        count += 1;
+        btn.dataset.count = count;
+        numEl.textContent = count;
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入一个色参考清单' : '已取消收藏');
+    });
+  });
+
+  /* ---- FAQ accordion ---- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- Comment expand ---- */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  var extraComments = [
+    ['陈默 · 独立设计师', '一个色的思路让我在提案时少争论很多，客户更容易理解主色的价值。'],
+    ['苏见 · 电商运营', '同色阶做主图确实更统一，转化数据也更稳定了，值得长期坚持。'],
+    ['何一 · 空间设计师', '门头用单一主色在远距离识别上优势明显，一个色的方案很务实。']
+  ];
+  commentToggle.addEventListener('click', function(){
+    var expanded = commentToggle.dataset.expanded === 'true';
+    if(expanded){
+      while(commentList.children.length > 2){
+        commentList.removeChild(commentList.lastElementChild);
+      }
+      commentToggle.dataset.expanded = 'false';
+      commentToggle.textContent = '展开更多讨论';
+      commentToggle.setAttribute('aria-expanded','false');
+    } else {
+      extraComments.forEach(function(c){
+        var li = document.createElement('li');
+        var strong = document.createElement('strong');
+        strong.textContent = c[0];
+        var span = document.createElement('span');
+        span.textContent = c[1];
+        li.appendChild(strong);
+        li.appendChild(span);
+        commentList.appendChild(li);
+      });
+      commentToggle.dataset.expanded = 'true';
+      commentToggle.textContent = '收起讨论';
+      commentToggle.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* ---- Copy link ---- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---- Share ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    var data = { title: '一个色 · 品牌配色视觉体系', text: '一个色：让色彩记忆成为品牌的锚点', url: url };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('已准备好分享链接，可复制后发送给同事');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).catch(function(){});
+      }
+    }
+  });
+
+  /* ---- Back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* ---- Active nav highlight ---- */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(link){
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
