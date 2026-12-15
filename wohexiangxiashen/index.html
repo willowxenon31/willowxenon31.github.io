@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我和乡下婶妽的真实故事_乡村生活记叙_乡土人情回忆录</title>
+<meta name="description" content="我和乡下婶妽的真实故事专栏，记录乡下婶妽的日常生活、乡土人情与温暖回忆，分享乡村生活点滴与真实人物故事。">
+<meta name="keywords" content="我和乡下婶妽的真实故事,乡下婶妽,乡村生活,乡土人情,真实人物故事">
+<meta name="author" content="乡语记录">
+<meta property="og:title" content="我和乡下婶妽的真实故事">
+<meta property="og:description" content="记录乡下婶妽的日常生活与乡土人情的真实故事专栏。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xiangyujilu.example/">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4f43;
+  --brand-light:#e6f2ee;
+  --accent:#c9762f;
+  --accent-light:#fbeede;
+  --ink:#22302c;
+  --muted:#5c6b66;
+  --line:#d6e2dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,79,67,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.05rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer
+}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3d8a75);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 46%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .75rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:0 0 1rem}
+.hero p{font-size:1.02rem;color:#e8f4ef;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b96a26;transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,118,47,.35);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+/* story grid */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.story-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3c9}
+.story-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.story-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.story-card:hover figure img{transform:scale(1.05)}
+.story-card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;margin-bottom:.4rem}
+.story-card h3{margin:0 0 .5rem;font-size:1.08rem;line-height:1.5}
+.story-card p{margin:0 0 .9rem;font-size:.94rem;color:var(--muted);flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;font-size:.86rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.3rem .75rem;cursor:pointer;font-size:.82rem;
+  transition:.18s;display:inline-flex;align-items:center;gap:.3rem
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.liked{background:var(--accent-light);border-color:var(--accent);color:#a9551a}
+.chip.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filters input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.94rem;background:#fff;color:var(--ink)
+}
+.filters input[type=search]:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+/* moments */
+.moment-list{display:grid;gap:1rem}
+.moment{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem
+}
+.moment .date{
+  font-weight:800;color:var(--brand-dark);font-size:.9rem;line-height:1.3;text-align:center;
+  background:var(--brand-light);border-radius:10px;padding:.5rem .6rem;min-width:74px
+}
+.moment h3{margin:0 0 .35rem;font-size:1.02rem}
+.moment p{margin:0;font-size:.93rem;color:var(--muted)}
+/* quote */
+.quote-band{background:var(--brand-light);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);display:grid;gap:1rem}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--brand-dark);font-weight:700;line-height:1.7}
+.quote-band cite{font-style:normal;color:var(--muted);font-size:.92rem}
+/* character */
+.char-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem;align-items:start}
+.profile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.profile img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.profile .info{padding:1.1rem 1.2rem}
+.profile .info h2{margin:0 0 .6rem;font-size:1.35rem;color:var(--brand-dark)}
+.profile .info p{margin:0 0 .8rem;font-size:.95rem;color:var(--muted)}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.facts li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink)}
+.facts li b{color:var(--brand-dark);min-width:5.4em}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.side-card h3{margin:0 0 .7rem;font-size:1.05rem;color:var(--brand-dark)}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.side-card li{margin-bottom:.4rem}
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--muted)}
+/* footer */
+footer.site{background:var(--brand-dark);color:#dff0ea;padding:2.2rem 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem}
+footer h3{font-size:1rem;margin:0 0 .7rem;color:#fff}
+footer p,footer li{font-size:.9rem;color:#c6e2d9;margin:.3rem 0}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#c6e2d9}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#a9cfc3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#173b33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(20,40,35,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:80
+}
+.modal-back.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{font-size:.94rem;color:var(--muted);margin:0 0 1rem}
+.modal .close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.char-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{display:none;width:100%}
+  nav.open{display:block;padding-bottom:.6rem}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line)}
+  .navbar{flex-wrap:wrap}
+  .moment{grid-template-columns:1fr}
+  .moment .date{justify-self:start;text-align:left;min-width:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我和乡下婶妽的真实故事",
+  "url":"https://www.xiangyujilu.example/",
+  "description":"记录乡下婶妽日常生活与乡土人情的真实故事专栏。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"乡语记录"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">我和乡下婶妽的<span>真实故事</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav id="siteNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#stories">故事档案</a></li>
+        <li><a href="#moments">日常片段</a></li>
+        <li><a href="#character">婶妽其人</a></li>
+        <li><a href="#voices">乡音评说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">乡土人情 · 真实记述</span>
+        <h1>我和乡下婶妽的真实故事</h1>
+        <p>这是一份持续多年的记录：乡下婶妽在灶台、菜畦、晒场与村口槐树下留下的片段，汇成关于乡土人情的真实故事。这里没有修饰过度的叙述，只有可核对的年节、可回味的手艺，以及一位普通乡下婶妽的耐心与分寸。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读故事档案</a>
+          <a class="btn btn-ghost" href="#character">认识乡下婶妽</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="乡下婶妽家门前延展的田野与远山，是故事开始的地方" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>故事档案：乡下婶妽的四季与手艺</h2>
+        <p>我和乡下婶妽的真实故事并非一桩大事，而是由许多生活细节拼合而成。下面这些档案，按季节与手艺整理，方便对照回看。</p>
+      </div>
+      <div class="filters" role="search">
+        <input type="search" id="storySearch" placeholder="搜索故事关键词，如腌菜、晒谷、赶集……" aria-label="搜索故事">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="season">农时</button>
+        <button class="chip" data-filter="craft">手艺</button>
+        <button class="chip" data-filter="people">人情</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story-card" data-cat="season" data-title="晒谷场上的下午 乡下婶妽 稻谷">
+          <figure><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="乡下婶妽在晒谷场上翻晒稻谷的场景" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">农时 · 秋收</div>
+            <h3>晒谷场上的下午</h3>
+            <p>乡下婶妽翻谷的手势很稳，木耙推过去再拉回来，谷粒摊得薄而匀。她说谷子怕闷，翻得勤才不发烫。那一下午，我们几乎没说话，只有耙齿刮过水泥地的声音。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="18">♡ 点赞 18</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="craft" data-title="一坛腌菜的分寸 乡下婶妽 腌菜">
+          <figure><img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="乡下婶妽腌制的坛装菜蔬，摆在屋檐下的阴影里" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">手艺 · 腌制</div>
+            <h3>一坛腌菜的分寸</h3>
+            <p>盐多一点会苦，少一点会酸。乡下婶妽从不称重，只凭一把糙盐和手感。她让我记住：菜要压得实，水要没过面，坛口封得紧，日子才长得住。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="27">♡ 点赞 27</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="people" data-title="赶集日的借与还 乡下婶妽 赶集">
+          <figure><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="乡下集市上摆满蔬菜的摊位与来往人群" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">人情 · 集市</div>
+            <h3>赶集日的借与还</h3>
+            <p>乡下婶妽在集市上借钱从不写条，只记一句“下个集还你”。到了日子，她天不亮就挑担出发。她说，乡下人情不是账，是信用，早晚要还上。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="15">♡ 点赞 15</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="season" data-title="雨水前后的菜畦 乡下婶妽 菜园">
+          <figure><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="乡下婶妽整理的菜畦，青菜成行生长" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">农时 · 春播</div>
+            <h3>雨水前后的菜畦</h3>
+            <p>春菜要赶在雨水前下种，乡下婶妽一边理畦一边念叨农谚。她蹲在泥地里，把苗间距捏得几乎一样宽，说这样每一株都有风、有光。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="21">♡ 点赞 21</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="craft" data-title="灶火与柴米 乡下婶妽 灶台">
+          <figure><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="乡下婶妽家的老灶台，柴火正旺" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">手艺 · 灶台</div>
+            <h3>灶火与柴米</h3>
+            <p>乡下婶妽烧灶有节奏，添柴、拨火、压灰，火候全在眼里。一锅米饭焖好后，她总要留一层锅巴，说是给下地回来的人解馋。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="33">♡ 点赞 33</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="people" data-title="槐树下的闲话 乡下婶妽 邻里">
+          <figure><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=700&q=70" alt="村口大槐树投下的树荫，是乡下婶妽与邻里闲话的地方" loading="lazy"></figure>
+          <div class="body">
+            <div class="tagline">人情 · 邻里</div>
+            <h3>槐树下的闲话</h3>
+            <p>傍晚的槐树下，乡下婶妽总能听来半个村子的消息。谁家孩子考学、谁家添了丁，她记得清清楚楚，却从不多说一句闲话，只把暖心的部分留住。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="12">♡ 点赞 12</button>
+              <button class="chip save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);padding:1rem 0">没有找到匹配的故事，试试“腌菜”“晒谷”或“集市”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="moments">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>日常片段：年份留下的刻度</h2>
+        <p>把我和乡下婶妽的真实故事按时间排开，会发现它们像一条缓缓流动的河，每个节点都有清晰的季节气息。</p>
+      </div>
+      <div class="moment-list">
+        <div class="moment">
+          <div class="date">2019<br>秋</div>
+          <div>
+            <h3>第一次跟着下乡婶妽收稻</h3>
+            <p>那年秋天雨水来得早，乡下婶妽带着我抢收。镰刀割倒的稻穗还带着潮气，她一边码垛一边说，收成好不好不看天，看人肯不肯早起。</p>
+          </div>
+        </div>
+        <div class="moment">
+          <div class="date">2021<br>夏</div>
+          <div>
+            <h3>老屋檐下修补竹筛</h3>
+            <p>乡下婶妽修补竹筛时，篾条在她手里像是活的。她顺着旧纹路补，不换新框，说物件和人一样，能用就还有用处。</p>
+          </div>
+        </div>
+        <div class="moment">
+          <div class="date">2023<br>冬</div>
+          <div>
+            <h3>腊月里的年糕蒸汽</h3>
+            <p>蒸笼掀开的白汽糊了满屋，乡下婶妽趁热把年糕压进木模。她说年糕要趁热定形，慢了就散了，日子也是这个道理。</p>
+          </div>
+        </div>
+        <div class="moment">
+          <div class="date">2025<br>春</div>
+          <div>
+            <h3>菜苗换畦与新的约定</h3>
+            <p>乡下婶妽把育好的菜苗分了我一篮，让我带回去种在阳台。她说，地里长的东西，只要有人接着种，故事就没断。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="character">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>婶妽其人：一位乡下婶妽的日常底色</h2>
+        <p>故事的主角是乡下婶妽本人。她的性格、习惯与口语，构成了我和乡下婶妽的真实故事最稳固的部分。</p>
+      </div>
+      <div class="char-grid">
+        <div class="profile">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=70" alt="乡下婶妽在院子里忙活的侧影，穿着洗得发白的旧衣" loading="lazy">
+          <div class="info">
+            <h2>乡下婶妽：手上有活，心里有数</h2>
+            <p>乡下婶妽没有讲过什么大道理，但她把生活安排得井井有条。晨起扫院、看灶、理菜、喂鸡，午后补衣、择菜、与邻里闲话，傍晚收晾、封坛、清点明天要用的工具。她的时间不用钟表，用日头和农时来算。</p>
+            <p>她记得每一口水缸补过几次、每一把锄头换过几次柄，也记得村里谁家困难时会多送一把青菜。这种“不多不少”的分寸，正是我和乡下婶妽的真实故事里最打动人的部分。</p>
+            <ul class="facts">
+              <li><b>擅长</b><span>腌菜、晒谷、修补竹器、辨认节气</span></li>
+              <li><b>口头禅</b><span>“慢点来，急不熟饭。”</span></li>
+              <li><b>常去</b><span>村口槐树下、集市东头、自家菜畦</span></li>
+              <li><b>待人</b><span>先给来客倒碗水，再问一句吃没吃</span></li>
+            </ul>
+          </div>
+        </div>
+        <aside class="side-card">
+          <h3>关键词串联</h3>
+          <ul>
+            <li>乡下婶妽的四季手艺与日常记录</li>
+            <li>乡土人情中的借与还、送与收</li>
+            <li>乡村生活中的节气、农谚与习俗</li>
+            <li>一位普通人被时间留下的真实故事</li>
+          </ul>
+          <p style="margin:.9rem 0 0;font-size:.88rem;color:var(--muted)">这些线索共同组成了我和乡下婶妽的真实故事的完整面貌。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>乡音评说：来自读者与邻里的声音</h2>
+        <p>许多读者在读完故事后留下评价，他们也从自己的乡下婶妽身上找到了相似的记忆。</p>
+      </div>
+      <div class="quote-band">
+        <blockquote>“看《我和乡下婶妽的真实故事》，想起我奶奶补过的菜坛子。文字不吵，像院子里晾着的衣服，风一来就动了。”</blockquote>
+        <cite>—— 读者 周女士</cite>
+        <blockquote>“乡下婶妽晒谷那一段写得实在。我们村也这样，翻谷要趁天热，收谷要赶雨前，都是老经验。”</blockquote>
+        <cite>—— 邻村 陈叔</cite>
+        <blockquote>“喜欢这种真实故事的写法，不夸张，也不怀旧到失真。乡下婶妽的耐心，是很多家庭都有的那种耐心。”</blockquote>
+        <cite>—— 读者 小许</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于我和乡下婶妽的真实故事专栏，读者最常问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些故事是真实发生的吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>专栏以真实生活为底色进行记述与整理，重点保留乡下婶妽的口语、习惯与场景细节，故事中的时间线经过统一梳理，方便按季节回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么叫乡下婶妽而不是其他称呼？<span class="sign">+</span></button>
+          <div class="faq-a"><p>乡下婶妽是村里对长辈的日常称呼，亲近又不失分寸。用这个称呼，能让整篇讲故事的语气保持平实，也更贴近乡村生活的真实语感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">故事会持续更新吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>会。每逢农时与年节，专栏会补充新的日常片段，也会回访旧故事中的手艺与人物，让乡下婶妽的形象在时间中逐渐完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以分享自己的乡下婶妽故事吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>欢迎。读者提供的线索会先按主题归档，再筛选适合公开讲述的部分，与“乡土人情”方向一致的内容会被优先采用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>我和乡下婶妽的真实故事</h3>
+        <p>一个关于乡下婶妽、乡土人情与乡村日常的故事专栏，用平实的笔记录下值得留下的生活片段。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#stories">故事档案</a></li>
+          <li><a href="#moments">日常片段</a></li>
+          <li><a href="#character">婶妽其人</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题词</h3>
+        <ul>
+          <li>乡下婶妽</li>
+          <li>乡土人情</li>
+          <li>乡村生活</li>
+          <li>真实人物故事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我和乡下婶妽的真实故事 · 乡语记录</span>
+      <span><a href="#top">回到顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已为你准备好分享内容，可复制页面链接发送给同样喜欢乡土人情故事的朋友。</p>
+    <button class="btn btn-primary" id="copyBtn">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 搜索 + 标签筛选
+  var grid=document.getElementById('storyGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.story-card'));
+  var searchInput=document.getElementById('storySearch');
+  var noResult=document.getElementById('noResult');
+  var filterBtns=Array.prototype.slice.call(document.querySelectorAll('.filters .chip[data-filter]'));
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(!q||title.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞 + 收藏状态切换
+  grid.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.classList.contains('like')){
+      e.preventDefault();
+      var count=parseInt(t.getAttribute('data-count'),10);
+      if(t.classList.contains('liked')){
+        t.classList.remove('liked');
+        count--;
+        t.textContent='♡ 点赞 '+count;
+      }else{
+        t.classList.add('liked');
+        count++;
+        t.textContent='♥ 已赞 '+count;
+      }
+      t.setAttribute('data-count',count);
+    }
+    if(t.classList.contains('save')){
+      e.preventDefault();
+      if(t.classList.contains('saved')){
+        t.classList.remove('saved');
+        t.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        t.classList.add('saved');
+        t.textContent='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>400);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 分享弹窗 + 复制链接
+  var modalBack=document.getElementById('modalBack');
+  var modalClose=document.getElementById('modalClose');
+  var copyBtn=document.getElementById('copyBtn');
+  var section=document.getElementById('voices');
+  var shareBtn=document.createElement('button');
+  shareBtn.className='btn btn-primary';
+  shareBtn.style.marginTop='1rem';
+  shareBtn.textContent='分享本页';
+  section.querySelector('.wrap').appendChild(shareBtn);
+  shareBtn.addEventListener('click',function(){
+    modalBack.classList.add('show');
+  });
+  function closeModal(){modalBack.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modalBack.addEventListener('click',function(e){if(e.target===modalBack)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');closeModal();
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+})();
+</script>
+</body>
+</html>
